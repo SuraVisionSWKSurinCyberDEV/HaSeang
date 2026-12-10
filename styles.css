@@ -477,3 +477,23 @@ main::before { content: ""; position: absolute; left: 0; right: 0; top: 0; heigh
     height: 220px;
   }
 }
+/* ข้อมูลชั้นเรียนและแผนการเรียนของสมาชิก */
+.member-extra-info {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  color: var(--text-soft);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.member-extra-info strong {
+  color: var(--lime);
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .member-extra-info {
+    font-size: 12px;
+  }
+}
