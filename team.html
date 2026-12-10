@@ -1,4 +1,83 @@
 
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ทำเนียบสมาชิกพรรค</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+  background: #030812;
+  color: #fff;
+}
+
+.team-member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 22px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.team-member-photo {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.team-member-card {
+  overflow: hidden;
+  padding: 14px;
+  border-radius: 16px;
+  background: #0b1424;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.team-member-role {
+  display: block;
+  margin-bottom: 8px;
+  color: #9fb8dc;
+  font-size: 14px;
+}
+
+.team-member-card h3 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .team-member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .team-member-photo {
+    height: 220px;
+  }
+}
+
+@media (max-width: 360px) {
+  .team-member-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
 <div id="teamDirectory" class="team-member-grid">
 
   <article class="team-member-card" data-team-member data-search="นายพงศกร นิ่มเจริญ หัวหน้าพรรค">
@@ -374,3 +453,6 @@
   </article>
 
 </div>
+
+</body>
+</html>
