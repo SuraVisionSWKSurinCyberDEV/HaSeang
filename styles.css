@@ -505,3 +505,20 @@ body {
 .team-member-grid {
   padding: 30px 20px;
 }
+/* ข้อมูลชั้นเรียนและแผนการเรียน */
+.team-member-detail {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  color: #9fb8dc;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.team-member-detail p {
+  margin: 0;
+}
+
+.team-member-detail strong {
+  color: #b8e66a;
+}
